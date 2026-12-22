@@ -4,6 +4,22 @@ Everything in this folder runs on your device, without an internet connection.
 Open this folder in Cove (**File › Open Folder…**), then open a terminal with
 **Terminal › New Terminal**. The terminal starts in this folder.
 
+## Try Git and GitHub
+
+This folder is also a Git repository, linked to
+[mana-am/cove-examples](https://github.com/mana-am/cove-examples) on GitHub. Sign in to GitHub in
+Cove to see its issues and pull requests.
+
+- **Source Control**: edit `hello.py`, see your change beside the original, then commit it.
+- **GitHub**: the issues and pull requests. Start with the tour issue,
+  [#1](https://github.com/mana-am/cove-examples/issues/1), which links everything else.
+- Pull request [#2](https://github.com/mana-am/cove-examples/pull/2) has review comments,
+  one with a suggested change you can apply in one tap.
+- Pull request [#8](https://github.com/mana-am/cove-examples/pull/8) has a failing check: open it
+  to see the error and how to fix it.
+- **GitHub Actions**: the Examples checks, which run every example on each push.
+- **Git History** and **Git Blame**: who changed each line, and when.
+
 ## Quick examples
 
 ```sh
