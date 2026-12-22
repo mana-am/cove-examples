@@ -24,6 +24,8 @@ and choose **Run Current Cell in Cove Python** from the ▶ menu.
 | --- | --- |
 | `hello.py` | `print()` and `input()`: asks your name and a number, prints a times table |
 | `standard_library.py` | Built-in modules: counting words, dates, an SQLite database, JSON files |
+| `multiprocessing_tasks.py` | `multiprocessing` and `concurrent.futures`: a pool, a queue, a shared counter. In Cove the workers are threads in one Python, so they take turns |
+| `turtle_drawing.py` | `turtle`: a rainbow spiral and a star; the picture opens in a new tab when the program ends |
 | `numpy_basics.py` | NumPy arrays: a million dice rolls, two equations, a table of temperatures |
 | `pandas_bakery.py` | pandas: three months of bakery orders summed up by month, item and weekday |
 | `matplotlib_chart.py` | Matplotlib: a line chart and a bar chart that open in a new tab |
