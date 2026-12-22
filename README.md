@@ -14,11 +14,14 @@ Cove to see its issues and pull requests.
 - **GitHub**: the issues and pull requests. Start with the tour issue,
   [#1](https://github.com/mana-am/cove-examples/issues/1), which links everything else.
 - Pull request [#2](https://github.com/mana-am/cove-examples/pull/2) has review comments,
-  one with a suggested change you can apply in one tap.
+  one with a suggested change.
 - Pull request [#8](https://github.com/mana-am/cove-examples/pull/8) has a failing check: open it
   to see the error and how to fix it.
 - **GitHub Actions**: the Examples checks, which run every example on each push.
 - **Git History** and **Git Blame**: who changed each line, and when.
+- To change something yourself, pick up issue [#3](https://github.com/mana-am/cove-examples/issues/3).
+  You can't push to this repository directly, so Cove offers to make your own copy (a fork) when you
+  create the pull request.
 
 ## Quick examples
 
