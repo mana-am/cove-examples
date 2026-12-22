@@ -1,0 +1,15 @@
+name: Example idea
+description: Suggest a new example or a better way to show something.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What should the example show?
+    validations:
+      required: true
+  - type: input
+    id: language
+    attributes:
+      label: Language or tool
+      placeholder: Python, Node.js, SQLite, Git…

@@ -1,0 +1,32 @@
+name: Bug report
+description: An example doesn't run or prints something wrong.
+labels: [bug]
+body:
+  - type: input
+    id: file
+    attributes:
+      label: Which example?
+      placeholder: hello.py
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: The command you ran and what it printed.
+      render: shell
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+  - type: dropdown
+    id: device
+    attributes:
+      label: Where did you run it?
+      options:
+        - Cove on iPad
+        - Cove on iPhone
+        - Cove on a Mac
+        - Somewhere else
