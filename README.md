@@ -8,10 +8,9 @@ Open this folder in Cove (**File › Open Folder…**), then open a terminal wit
 
 This folder is also a Git repository, linked to
 [mana-am/cove-examples](https://github.com/mana-am/cove-examples) on GitHub. Sign in to GitHub in
-Cove (the **Accounts** button at the bottom left) to see its issues and pull requests.
+Cove to see its issues and pull requests.
 
 - **Source Control**: edit `hello.py`, see your change beside the original, then commit it.
-  The status bar shows when GitHub has new commits; tap it to pull them.
 - **GitHub**: the issues and pull requests. Start with the tour issue,
   [#1](https://github.com/mana-am/cove-examples/issues/1), which links everything else.
 - Pull request [#2](https://github.com/mana-am/cove-examples/pull/2) has review comments,
