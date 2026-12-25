@@ -5,7 +5,7 @@
 import React, { useEffect, useState } from 'react';
 import cove from 'cove';
 
-const EFFECTS = ['none', 'comic', 'monochrome', 'bloom', 'pixellate'] as const;
+const EFFECTS = ['none', 'comicInk', 'noir', 'neonGlow', 'heatmap'] as const;
 
 export default function App() {
   const [sessionId, setSessionId] = useState<string | null>(null);
@@ -22,9 +22,9 @@ export default function App() {
     (async () => {
       try {
         const res = await cove.vision.start({
-          camera: 'front',
-          detectors: ['hand'],
-          preview: true,
+          facing: 'front',
+          hand: true,
+          preview: { visible: true },
         });
         activeId = res?.id ?? null;
         setSessionId(activeId);
@@ -45,8 +45,7 @@ export default function App() {
   const pickEffect = async (next: string) => {
     setEffect(next);
     if (!sessionId) return;
-    const effects = next === 'none' ? [] : [{ type: next, intensity: 0.8 }];
-    await cove.vision.setEffects({ id: sessionId, effects }).catch(() => {});
+    await cove.vision.setEffects({ id: sessionId, filter: next, filterIntensity: 0.8 }).catch(() => {});
   };
 
   return (

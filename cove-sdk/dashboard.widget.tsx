@@ -1,9 +1,9 @@
 /** @jsxImportSource @mana-sdk/widget */
-// Multi-size Home Screen widget using Mana-aligned SwiftUI components (gradients, Gauge, BarChart).
+// Multi-size Home Screen widget using Mana-aligned SwiftUI components (gradients, Gauge, Chart).
 // May ask for: Nothing.
 
 import { extension, device } from 'cove';
-import { VStack, HStack, ZStack, Text, Symbol, Gauge, BarChart, LinearGradient, Spacer } from '@mana-sdk/widget';
+import { VStack, HStack, ZStack, Text, Symbol, Gauge, Chart, LinearGradient, GradientStop, Spacer } from '@mana-sdk/widget';
 
 const info = await device.deviceInfo.getInfo();
 const battery = Math.round(((info.batteryLevel ?? 0.8) < 0 ? 0.8 : info.batteryLevel) * 100);
@@ -23,7 +23,10 @@ await extension.widget.set({
     containerBackground: '#0E1726',
     small: (
       <ZStack>
-        <LinearGradient colors={['#0E1726', '#1B2D4F']} startPoint="topLeading" endPoint="bottomTrailing" />
+        <LinearGradient startPoint="topLeading" endPoint="bottomTrailing">
+          <GradientStop color="#0E1726" location={0} />
+          <GradientStop color="#1B2D4F" location={1} />
+        </LinearGradient>
         <VStack alignment="leading" spacing={8} padding={14}>
           <HStack spacing={6}>
             <Symbol name="bolt.fill" size={16} color="#38BDF8" />
@@ -37,7 +40,10 @@ await extension.widget.set({
     ),
     medium: (
       <ZStack>
-        <LinearGradient colors={['#0E1726', '#1B2D4F']} startPoint="topLeading" endPoint="bottomTrailing" />
+        <LinearGradient startPoint="topLeading" endPoint="bottomTrailing">
+          <GradientStop color="#0E1726" location={0} />
+          <GradientStop color="#1B2D4F" location={1} />
+        </LinearGradient>
         <HStack spacing={14} padding={14}>
           <VStack alignment="leading" spacing={6}>
             <Text size={15} weight="bold" color="#FFFFFF">Weekly Pulse</Text>
@@ -45,7 +51,7 @@ await extension.widget.set({
             <Spacer />
             <Gauge value={battery} min={0} max={100} label={`${battery}%`} tint="#38BDF8" />
           </VStack>
-          <BarChart data={weekly} color="#38BDF8" />
+          <Chart chartType="bar" xLabels={weekly.map(day => day.label)} yValues={weekly.map(day => day.value)} tint="#38BDF8" />
         </HStack>
       </ZStack>
     ),
